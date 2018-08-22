@@ -43,8 +43,8 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: NO
-- FPS: 15-30
-- Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. One graphical bug: the hand with gun usually does not appear, and when it does is only half visible.
+- FPS: 15-70
+- Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. Game averages at a good framerate and is far more playable than GoldenEye and Perfect Dark. One graphical bug: the hand with gun usually does not appear, and when it does is only half visible.
 
 ## A
 
@@ -106,6 +106,15 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 16-30FPS; 23-55FPS (sound off)
 - Notes: Disable dynarec loop optimisation or the game will hang at the start of the first mission. Game averages at around 20-25FPS with drops to 16-18FPS when an explosion or some other large-scale action is going on (the closer to the player, the worse the framerate drops?). Quickly clears up to about 30FPS once enemies aren't on-screen. Another game that gains massively with sound off, averaging 30 but dropping with explosions/action. Once our Media Engine code is in better shape, we should be getting similar or the same speed with sound.
 
+## T
+
+### Turok: Dinosaur Hunter (NTSC)
+
+- Daedalus version: 1.1.3
+- Playable:
+- Sound:
+- FPS: 
+- Notes: Intros take incredibly long to get through with sound enabled. Instead, disable sound for the intro and enable it once you've gotten past them.
 ## W
 
 ### Wave Race 64 (NTSC)
