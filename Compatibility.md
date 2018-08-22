@@ -106,15 +106,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 16-30FPS; 23-55FPS (sound off)
 - Notes: Disable dynarec loop optimisation or the game will hang at the start of the first mission. Game averages at around 20-25FPS with drops to 16-18FPS when an explosion or some other large-scale action is going on (the closer to the player, the worse the framerate drops?). Quickly clears up to about 30FPS once enemies aren't on-screen. Another game that gains massively with sound off, averaging 30 but dropping with explosions/action. Once our Media Engine code is in better shape, we should be getting similar or the same speed with sound.
 
-## T
-
-### Turok: Dinosaur Hunter (NTSC)
+### Star Wars: Rogue Squadron (NTSC)
 
 - Daedalus version: 1.1.3
-- Playable:
-- Sound:
-- FPS: 
-- Notes: Intros take incredibly long to get through with sound enabled. Instead, disable sound for the intro and enable it once you've gotten past them.
+- Playable: NO
+- Sound: NO
+- FPS: N/A
+- Notes: Freezes at 0FPS upon boot. Further testing required.
+
 ## W
 
 ### Wave Race 64 (NTSC)
