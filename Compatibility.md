@@ -44,4 +44,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: NO
 - FPS: 15-30
-- Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. 
+- Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. One graphical bug: the hand with gun usually does not appear, and when it does is only half visible.
+
+## A
+
+### Aerogauge (NTSC)
+
+- Daedalus version: 1.1.3
+- Playable: YES
+- Sound: YES (async)
+- FPS: 17-30
+- Notes: Game runs flawlessly at 30FPS in modes without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game typically runs at between 22-30FPS. Game runs fine with optimal settings.
