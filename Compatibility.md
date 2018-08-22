@@ -73,7 +73,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: YES (async)
-- FPS: 30-52FPS; 40-100FPS (sound off)
+- FPS: 30-52FPS; 40-**100**FPS (sound off)
 - Notes: 30FPS at the start with all 30 racers on-screen, this gradually increases to the high 30s or low 40s and in first place in some maps you may get even higher. Game averages around the 40s up to the 50FPS mark in time trials, but unfortunately doesn't go much higher. Disabling sound gets phenomenal results however: with sound disabled, the game comes close to **100FPS**, often in the mid 90FPS region. (Course: Silence, time trial mode - 50FPS with sound by comparison). 
 
 ## L
@@ -86,6 +86,16 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 10-20FPS; 14-31FPS (sound off)
 - Notes: Averages around 12FPS with sound, 16FPS without; definitely playable, but room for improvement. The inventory screen runs at 30FPS with sound but I decided against counting that. (I did, however, count interiors since they're part of the game). Text is often glitched - this _can_ be fixed, however, by enabling texture update check (the higher, the slower the text unglitches but better performance). No other visible glitches.
 
+## P
+
+### Perfect Dark (NTSC)
+
+- Daedalus version: 1.1.3
+- Playable: YES (very slow)
+- Sound: YES (async)
+- FPS: 1-15FPS; 4-18FPS (sound off)
+- Notes: This game is "playable" in a broad sense of the word, as nothing is "broken"; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on at the end of the first mission. Sound off makes firefights more bearable but it looks like the CPU is dying with or without having to send instructions to the ME, so sound doesn't change too much.
+
 ## S
 
 ### Star Fox 64 (NTSC)
@@ -93,7 +103,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: YES (async)
-- FPS: 16-30FPS; 23-55FPS(sound off)
+- FPS: 16-30FPS; 23-55FPS (sound off)
 - Notes: Disable dynarec loop optimisation or the game will hang at the start of the first mission. Game averages at around 20-25FPS with drops to 16-18FPS when an explosion or some other large-scale action is going on (the closer to the player, the worse the framerate drops?). Quickly clears up to about 30FPS once enemies aren't on-screen. Another game that gains massively with sound off, averaging 30 but dropping with explosions/action. Once our Media Engine code is in better shape, we should be getting similar or the same speed with sound.
 
 ## W
