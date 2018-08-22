@@ -54,4 +54,4 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES (async)
 - FPS: 17-30
-- Notes: Game runs flawlessly at 30FPS in modes without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game typically runs at between 22-30FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS and performance even with other racers is usually 30FPS - full speed. With framerate limiting off, the game goes as high as _50FPS_ without other racers.
+- Notes: Game runs flawlessly at 30FPS in modes without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game typically runs at between 22-30FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS and the game is full speed at almost all times, with rare drops of one or two frames. With framerate limiting off, the game goes as high as _50FPS_ without other racers.
