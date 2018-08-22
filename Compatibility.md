@@ -2,6 +2,8 @@
 
 NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section.
 
+When submitting a compatibility report, please follow this structure. This may be submitted via discord or as a GitHub issue.
+
 Daedalus version: 
 
 Name of game:
@@ -32,4 +34,14 @@ Sound: Yes (Enabled during testing)
 
 Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game runs at between 22-30FPS. Game runs fine with optimal settings.
 
-## Compatibility List
+# Compatibility List
+
+## Numbers
+
+### 007: The World Is Not Enough (NTSC)
+
+- Daedalus version: 1.1.3
+- Playable: YES
+- Sound: NO
+- FPS: 20-30
+- Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. 
