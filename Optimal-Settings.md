@@ -24,7 +24,7 @@ Controller: Default (can be changed as per personal preference)
 
 Dynarec Memory Optimisation: Enabled
 
-Dynarec Loop Optimisation: Disabled (This is a great speedup, however it is extremely unstable and will likely cause issues)
+Dynarec Loop Optimisation: Enabled (NOTE: Very unstable - if your game has crashes, this is probably why)
 
 Dynarec Doubles Optimisation: Enabled
 
@@ -34,8 +34,8 @@ Clear N64 Depth Buffer: Disabled
 
 Double Display Lists: Enabled
 
-Video Rate Match: Yes
+Video Rate Match: Yes 
 
-Audio Rate Match: Yes
+Audio Rate Match: No
 
 Fog Emulation: Disabled
