@@ -106,6 +106,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 1-15FPS; 4-18FPS (sound off)
 - Notes: This game is "playable" in a broad sense of the word, as nothing is "broken"; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on at the end of the first mission. Sound off makes firefights more bearable but it looks like the CPU is dying with or without having to send instructions to the ME, so sound doesn't change too much.
 
+### Pilotwings 64 (NTSC)
+
+- Daedalus version: 1.1.3
+- Playable: NO
+- Sound: N/A
+- FPS: N/A
+- Notes: Gives an in-game error upon boot: "EEPROM CHECK FAILED". Unable to progress further
+
 ## S
 
 ### Star Fox 64 (NTSC)
