@@ -1,6 +1,6 @@
 ## Structure
 
-NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section.
+NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section. It also may be worth running games with the framerate limiter disabled for testing, so we can gauge how well the game runs if it has a stable full speed framerate.
 
 When submitting a compatibility report, please follow this structure. This may be submitted via discord or as a GitHub issue.
 
@@ -78,13 +78,23 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## L
 
-### Legend of Zelda: Ocarina of Time
+### Legend of Zelda: Ocarina of Time (NTSC)
 
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: YES (async)
 - FPS: 10-20FPS; 14-31FPS (sound off)
 - Notes: Averages around 12FPS with sound, 16FPS without; definitely playable, but room for improvement. The inventory screen runs at 30FPS with sound but I decided against counting that. (I did, however, count interiors since they're part of the game). Text is often glitched - this _can_ be fixed, however, by enabling texture update check (the higher, the slower the text unglitches but better performance). No other visible glitches.
+
+## S
+
+### Star Fox 64 (NTSC)
+
+- Daedalus version: 1.1.3
+- Playable: YES
+- Sound: YES (async)
+- FPS: 16-30FPS; 23-55FPS(sound off)
+- Notes: Disable dynarec loop optimisation or the game will hang at the start of the first mission. Game averages at around 20-25FPS with drops to 16-18FPS when an explosion or some other large-scale action is going on (the closer to the player, the worse the framerate drops?). Quickly clears up to about 30FPS once enemies aren't on-screen. Another game that gains massively with sound off, averaging 30 but dropping with explosions/action. Once our Media Engine code is in better shape, we should be getting similar or the same speed with sound.
 
 ## W
 
