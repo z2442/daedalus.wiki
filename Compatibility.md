@@ -43,5 +43,5 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: NO
-- FPS: 20-30
+- FPS: 15-30
 - Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. 
