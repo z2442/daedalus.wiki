@@ -76,6 +76,16 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 30-52FPS; 40-100FPS (sound off)
 - Notes: 30FPS at the start with all 30 racers on-screen, this gradually increases to the high 30s or low 40s and in first place in some maps you may get even higher. Game averages around the 40s up to the 50FPS mark in time trials, but unfortunately doesn't go much higher. Disabling sound gets phenomenal results however: with sound disabled, the game comes close to **100FPS**, often in the mid 90FPS region. (Course: Silence, time trial mode - 50FPS with sound by comparison). 
 
+## L
+
+### Legend of Zelda: Ocarina of Time
+
+- Daedalus version: 1.1.3
+- Playable: YES
+- Sound: YES (async)
+- FPS: 10-20FPS; 14-31FPS (sound off)
+- Notes: Averages around 12FPS with sound, 16FPS without; definitely playable, but room for improvement. The inventory screen runs at 30FPS with sound but I decided against counting that. (I did, however, count interiors since they're part of the game). Text is often glitched - this _can_ be fixed, however, by enabling texture update check (the higher, the slower the text unglitches but better performance). No other visible glitches.
+
 ## W
 
 ### Wave Race 64 (NTSC)
