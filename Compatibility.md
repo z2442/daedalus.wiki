@@ -55,3 +55,13 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Sound: YES (async)
 - FPS: 17-30
 - Notes: Game runs flawlessly at 30FPS in modes without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game typically runs at between 22-30FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS and the game is full speed at almost all times, with rare drops of one or two frames. With framerate limiting off, the game goes as high as _50FPS_ without other racers.
+
+## B
+
+### Banjo-Kazooie
+
+- Daedalus version: 1.1.3
+- Playable: YES
+- Sound: YES (async)
+- FPS: 10-30
+- Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary hitches of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
