@@ -18,7 +18,7 @@ Sound (Yes/No: Does it work?):
 
 Notes (Details: graphical bugs? issues? crashes?):
 
-### Sample report
+## Sample report
 
 Daedalus version: 1.1.3
 
@@ -112,7 +112,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: NO
 - Sound: NO
 - FPS: N/A
-- Notes: Freezes at 0FPS upon boot. Further testing required.
+- Notes: Freezes at 0FPS upon boot, no matter what settings are used.
 
 ## W
 
