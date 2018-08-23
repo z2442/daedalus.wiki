@@ -76,6 +76,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 30-52FPS; 40-**100**FPS (sound off)
 - Notes: 30FPS at the start with all 30 racers on-screen, this gradually increases to the high 30s or low 40s and in first place in some maps you may get even higher. Game averages around the 40s up to the 50FPS mark in time trials, but unfortunately doesn't go much higher. Disabling sound gets phenomenal results however: with sound disabled, the game comes close to **100FPS**, often in the mid 90FPS region. (Course: Silence, time trial mode - 50FPS with sound by comparison). 
 
+## G
+
+- Daedalus version: 1.1.3
+- Playable: YES
+- Sound: NO
+- FPS: 3-20FPS
+- Notes: Rarely breaks above 10FPS, difficult to play but it's not "broken" in any way. Dynarec Loop Optimisation causes a crash - disable.
+
 ## L
 
 ### Legend of Zelda: Ocarina of Time (NTSC)
@@ -148,7 +156,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: NO
 - Sound: YES (async)
 - FPS: 0-2FPS
-- Notes: Boots at 2FPS and simply doesn't improve. Bizarrely, menu music is actually at full speed. Game doesn't boot without audio - why?
+- Notes: Boots at 2FPS and simply doesn't improve. Bizarrely, menu music is actually at full speed. Game doesn't boot without audio - why? Further testing advised.
 
 ###  Turok 3: Shadow of Oblivion (NTSC)
 
