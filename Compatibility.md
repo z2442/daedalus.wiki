@@ -43,7 +43,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: NO
-- FPS: 15-70
+- FPS: 15-70FPS
 - Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. Game averages at a good framerate and is far more playable than GoldenEye and Perfect Dark. One graphical bug: the hand with gun usually does not appear, and when it does is only half visible.
 
 ## A
@@ -53,7 +53,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: YES (async)
-- FPS: 17-30
+- FPS: 17-30FPS
 - Notes: Game runs flawlessly at 30FPS in modes without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game typically runs at between 22-30FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS and the game is full speed at almost all times, with rare drops of one or two frames. With framerate limiting off, the game goes as high as _50FPS_ without other racers.
 
 ## B
@@ -63,7 +63,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: YES (async)
-- FPS: 9-30
+- FPS: 9-30FPS
 - Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary hitches of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
 
 ## F
@@ -104,7 +104,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES (very slow)
 - Sound: YES (async)
 - FPS: 1-15FPS; 4-18FPS (sound off)
-- Notes: This game is "playable" in a broad sense of the word, as nothing is "broken"; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on at the end of the first mission. Sound off makes firefights more bearable but it looks like the CPU is dying with or without having to send instructions to the ME, so sound doesn't change too much.
+- Notes: This game is "playable" in a broad sense of the word, as nothing is "broken"; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on at the end of the first mission.
 
 ### Pilotwings 64 (NTSC)
 
@@ -137,8 +137,8 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: YES (async)
-- FPS: 24-30FPS
-- Notes: Despite being known to have issues with async sound, the game has no crashes with async on 1.1.3! The castle area is a strong 30FPS, although it has falters, and Bob-Omb Battlefield being a massive level also has hitches. These don't drop below 24FPS however and scenes which don't overlook most of the battlefield usually hold 30FPS well.
+- FPS: 24-30FPS; 29-59FPS (sound off)
+- Notes: Disable Dynarec Loop Optimisation. Despite being known to have issues with async sound on other builds of Daedalus, the game has no crashes with async on 1.1.3! The castle area is a strong 30FPS, although it has falters, and Bob-Omb Battlefield being a massive level also has hitches. These don't drop below 24FPS however and scenes which don't overlook most of the battlefield usually hold 30FPS well. Performance should be almost faultless come the next update.
 
 ## T
 
