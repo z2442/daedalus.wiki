@@ -142,7 +142,15 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## T
 
-## Turok 3: Shadow of Oblivion (NTSC)
+### Turok: Dinosaur Hunter
+
+- Daedalus version: 1.1.3
+- Playable: NO
+- Sound: YES (async)
+- FPS: 0-2FPS
+- Notes: Boots at 2FPS and simply doesn't improve. Bizarrely, menu music is actually at full speed. Game doesn't boot without audio - why?
+
+###  Turok 3: Shadow of Oblivion (NTSC)
 
 - Daedalus version: 1.1.3
 - Playable: NO
