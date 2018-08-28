@@ -146,7 +146,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES (async)
 - FPS: 24-30FPS; 29-59FPS (sound off)
-- Notes: Disable Dynarec Loop Optimisation. Despite being known to have issues with async sound on other builds of Daedalus, the game has no crashes with async on 1.1.3! The castle area is a strong 30FPS, although it has falters, and Bob-Omb Battlefield being a massive level also has hitches. These don't drop below 24FPS however and scenes which don't overlook most of the battlefield usually hold 30FPS well. Without sound, the game almost never drops below full speed. Performance should be almost faultless come the next update. 
+- Notes: Disable Dynarec Loop Optimisation. Despite being known to have issues with async sound on other builds of Daedalus, the game has no crashes with async on 1.1.3! The castle area is a strong 30FPS, although it has falters, and Bob-Omb Battlefield being a massive level also has hitches. These don't drop below 24FPS however and scenes which don't overlook most of the battlefield usually hold 30FPS well. Without sound, the game almost never drops below full speed. Performance should be almost faultless come the next update. Having Texture Update Check disabled can cause wrong textures to be displayed sometimes.
 
 ## T
 
