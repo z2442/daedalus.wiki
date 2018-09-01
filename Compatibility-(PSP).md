@@ -66,6 +66,16 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 9-30FPS
 - Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary hitches of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
 
+## D
+
+### Dr Mario 64 (NTSC)
+
+- Daedalus version: 1.1.3
+- Playable: NO
+- Sound: YES (async)
+- FPS: 10FPS
+- Notes: Menu is broken. Unable to get in-game - subject to further testing 
+
 ## F
 
 ### F-Zero X (NTSC)
