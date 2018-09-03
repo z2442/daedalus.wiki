@@ -88,6 +88,8 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## G
 
+### GoldenEye 007 (NTSC)
+
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: NO
