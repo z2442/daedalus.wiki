@@ -124,7 +124,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES (sync)
 - FPS: 5-25FPS; 10-30FPS (sound off)
-- Notes: Works pretty well, albeit with numerous graphical glitches due to emulators in general not being very fond of Paper Mario. The game stutters each time you change the action you're doing (like going from walking to jumping, going from standing still to hammering, going from walking to spinning, etc.) which is annoying. Asynchronous audio causes graphical glitches, somehow, but I recommend having audio off for better speeds. Dynarec Memory Loop Optimization and Dynarec Loop Optimization should be turned off, as they cause crashes. Everything else works great from what was tested (which is up to Chapter 3).
+- Notes: Works pretty well, albeit with numerous graphical glitches due to emulators in general not being very fond of Paper Mario. The game stutters each time you change the action you're doing (like going from walking to jumping, going from standing still to hammering, going from walking to spinning, etc.) which is annoying. Asynchronous audio causes graphical glitches, somehow, but I recommend having audio off for better speeds. Dynarec Memory Loop Optimization and Dynarec Loop Optimization should be turned off, as they cause crashes. Everything else works great from what was tested (which is up to Chapter 3). Setting Texture Update Check to Every Frame fixes a few graphical issues.
 
 ### Perfect Dark (NTSC)
 
