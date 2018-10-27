@@ -136,11 +136,11 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ### Pilotwings 64 (NTSC)
 
-- Daedalus version: 1.1.3
-- Playable: NO
-- Sound: N/A
-- FPS: N/A
-- Notes: Gives an in-game error upon boot: "EEPROM CHECK FAILED". Unable to progress further
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: YES
+- FPS: 12-55
+- Notes: With 1.1.4 the game boots and runs at full speed in the menus! Unfortunately, it crashes at the end of any level.
 
 ## S
 
