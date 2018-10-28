@@ -6,15 +6,13 @@ When submitting a compatibility report, please follow this structure. This may b
 
 Daedalus version: 
 
-Name of game:
-
-Game region:
+Name of game (Region):
 
 Playable (Does it get in-game and function?):
 
-FPS (Lowest and highest framerates in-game):
+FPS (Lowest/highest framerates in-game):
 
-Sound (Yes/No: Does it work?):
+Sound (Yes/No; Does it work?):
 
 Notes (Details: graphical bugs? issues? crashes?):
 
@@ -22,9 +20,7 @@ Notes (Details: graphical bugs? issues? crashes?):
 
 Daedalus version: 1.1.3
 
-Name of game: Aerogauge
-
-Game region: NTSC
+Name of game: Aerogauge (NTSC)
 
 Playable: Yes
 
@@ -53,7 +49,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: YES (async)
-- FPS: 17-30FPS
+- FPS: 17-30FPS; 25-50FPS (sound off)
 - Notes: Game runs flawlessly at 30FPS in modes without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game typically runs at between 22-30FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS and the game is full speed at almost all times, with rare drops of one or two frames. With framerate limiting off, the game goes as high as _50FPS_ without other racers.
 
 ## B
@@ -64,7 +60,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES (async)
 - FPS: 9-30FPS
-- Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary hitches of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
+- Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary stutters of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
 
 ## D
 
@@ -93,8 +89,8 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.3
 - Playable: YES
 - Sound: NO
-- FPS: 3-20FPS
-- Notes: Rarely breaks above 10FPS, difficult to play but it's not "broken" in any way. Dynarec Loop Optimisation causes a crash - disable.
+- FPS: 2-20FPS
+- Notes: Rarely breaks above 10FPS, difficult to play but not broken in any way. Dynarec Loop Optimisation causes a crash when entering the pause menu - disable.
 
 ## L
 
@@ -108,7 +104,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## M
 
-### Mario Kart 64
+### Mario Kart 64 (NTSC)
 
 - Daedalus version: 1.1.3
 - Playable: YES
@@ -118,7 +114,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## P
 
-### Paper Mario
+### Paper Mario (NTSC)
 
 - Daedalus version: 1.1.3
 - Playable: YES
@@ -132,7 +128,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES (very slow)
 - Sound: YES (async)
 - FPS: 1-15FPS; 4-18FPS (sound off)
-- Notes: This game is "playable" in a broad sense of the word, as nothing is "broken"; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on at the end of the first mission.
+- Notes: This game is "playable" in a broad sense of the word, as nothing is broken; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on at the end of the first mission.
 
 ### Pilotwings 64 (NTSC)
 
@@ -150,7 +146,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES (async)
 - FPS: 16-30FPS; 23-55FPS (sound off)
-- Notes: Disable dynarec loop optimisation or the game will hang at the start of the first mission. Game averages at around 20-25FPS with drops to 16-18FPS when an explosion or some other large-scale action is going on (the closer to the player, the worse the framerate drops?). Quickly clears up to about 30FPS once enemies aren't on-screen. Another game that gains massively with sound off, averaging 30 but dropping with explosions/action. Once our Media Engine code is in better shape, we should be getting similar or the same speed with sound.
+- Notes: Disable dynarec loop optimisation or the game will hang at the start of the first mission. Game averages at around 20-25FPS with drops to 16-18FPS when an explosion or some other large-scale action is going on (the closer to the player, the worse the framerate drops?). Quickly clears up to about 30FPS once enemies aren't on-screen. Another game that gains massively with sound off, averaging 30 but dropping with explosions/action.
 
 ### Star Wars: Rogue Squadron (NTSC)
 
@@ -168,9 +164,9 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 24-30FPS; 29-59FPS (sound off)
 - Notes: Disable Dynarec Loop Optimisation. Despite being known to have issues with async sound on other builds of Daedalus, the game has no crashes with async on 1.1.3! The castle area is a strong 30FPS, although it has falters, and Bob-Omb Battlefield being a massive level also has hitches. These don't drop below 24FPS however and scenes which don't overlook most of the battlefield usually hold 30FPS well. Without sound, the game almost never drops below full speed. Performance should be almost faultless come the next update. Having Texture Update Check disabled can cause wrong textures to be displayed sometimes.
 
-## T
+## T
 
-### Turok: Dinosaur Hunter
+### Turok: Dinosaur Hunter (NTSC)
 
 - Daedalus version: 1.1.3
 - Playable: NO
