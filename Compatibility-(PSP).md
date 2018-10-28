@@ -106,11 +106,11 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ### Mario Kart 64 (NTSC)
 
-- Daedalus version: 1.1.3
+- Daedalus version: 1.1.4
 - Playable: YES
 - Sound: YES (async)
-- FPS: 18-24FPS; 20-30FPS (sound off)
-- Notes: Initial stages of a race dip low because everyone is tightly together but then it improves by about 4FPS. Average with sound is about 22FPS and average without is about 27FPS.
+- FPS: 18-31FPS; 25-32FPS (sound off)
+- Notes: Initial stages of a race dip low (along with a momentary stutter for the first second as the course is loaded, which I didn't count) because everyone is tightly together but then it improves. Average with sound is about 26FPS and average without is about 29FPS. Some courses exhibit crashes with all 3 dynarec speedups enabled, so experiment
 
 ## P
 
