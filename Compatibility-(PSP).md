@@ -62,6 +62,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 9-30FPS
 - Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary stutters of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
 
+### Battletanx: Global Assault (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: NO
+- Sound: N/A
+- FPS: N/A
+- Notes: Crashes during HLE patching.
+
 ## D
 
 ### Dr Mario 64 (NTSC)
@@ -76,7 +84,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ### F-Zero X (NTSC)
 
-- Daedalus version: 1.1.3
+- Daedalus version: 1.1.4
 - Playable: YES
 - Sound: YES (async)
 - FPS: 30-52FPS; 40-**100**FPS (sound off)
@@ -135,8 +143,8 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.4
 - Playable: YES
 - Sound: YES
-- FPS: 12-55
-- Notes: With 1.1.4 the game boots and runs at full speed in the menus! Unfortunately, it crashes at the end of any level.
+- FPS: 12-55 (~26 average in game)
+- Notes: With 1.1.4 the game boots and runs at full speed in the menus. Unfortunately, it crashes at the end of any level.
 
 ## S
 
