@@ -104,11 +104,11 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ### Legend of Zelda: Ocarina of Time (NTSC)
 
-- Daedalus version: 1.1.3
+- Daedalus version: 1.1.4
 - Playable: YES
 - Sound: YES (async)
 - FPS: 10-20FPS; 14-31FPS (sound off)
-- Notes: Averages around 12FPS with sound, 16FPS without; definitely playable, but room for improvement. The inventory screen runs at 30FPS with sound but I decided against counting that. (I did, however, count interiors since they're part of the game). Text is often glitched - this _can_ be fixed, however, by enabling texture update check (the higher, the slower the text unglitches but better performance). No other visible glitches.
+- Notes: Averages around 13FPS with sound, 167PS without; definitely playable, but room for improvement. The inventory screen runs at 30FPS with sound but I decided against counting that. (I did, however, count interiors since they're part of the game). Text is often glitched - this _can_ be fixed, however, by enabling texture update check (the higher, the slower the text un-glitches but better performance). Audio is not perfect.
 
 ## M
 
