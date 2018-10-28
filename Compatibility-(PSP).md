@@ -12,7 +12,7 @@ Playable (Does it get in-game and function?):
 
 FPS (Lowest/highest framerates in-game):
 
-Sound (Yes/No; Does it work?):
+Sound (Yes/No; Does it work? Async/Sync?):
 
 Notes (Details: graphical bugs? issues? crashes?):
 
@@ -26,7 +26,7 @@ Playable: Yes
 
 FPS: 17-30FPS
 
-Sound: Yes (Enabled during testing)
+Sound: Yes (async)
 
 Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game runs at between 22-30FPS. Game runs fine with optimal settings.
 
@@ -46,11 +46,11 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ### Aerogauge (NTSC)
 
-- Daedalus version: 1.1.3
+- Daedalus version: 1.1.4
 - Playable: YES
 - Sound: YES (async)
-- FPS: 17-30FPS; 25-50FPS (sound off)
-- Notes: Game runs flawlessly at 30FPS in modes without other racers. It does drop down to 17FPS at the beginning of a race where all racers are at the starting line: after that point, the game typically runs at between 22-30FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS and the game is full speed at almost all times, with rare drops of one or two frames. With framerate limiting off, the game goes as high as _50FPS_ without other racers.
+- FPS: 20-32FPS; 25-70FPS (sound off)
+- Notes: Game runs flawlessly at 30FPS (with sound) without other racers. It does drop down to the low 20s at the beginning of a race where all racers are at the starting line: after that point, the game averages at 27FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS at the beginning and the game is full speed otherwise, with occasional drops to 28FPS.
 
 ## B
 
