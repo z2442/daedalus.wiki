@@ -72,7 +72,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## D
 
-### DOOM 64
+### DOOM 64 (USA) Rev. A
 
 - Daedalus version: 1.1.4
 - Playable: YES
