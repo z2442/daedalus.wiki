@@ -72,6 +72,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## D
 
+### DOOM 64
+
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: YES (async)
+- FPS: 25-30 FPS (with or without audio)
+- Notes: Optimal settings (without video sync? on), a bit of crackling on the sound but not annoying in anyway. Internal save doesn't work, but it has password.
+
 ### Dr Mario 64 (NTSC)
 
 - Daedalus version: 1.1.3
