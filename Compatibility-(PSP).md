@@ -160,7 +160,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 10-20FPS; 14-31FPS (sound off)
 - Notes: Averages around 13FPS with sound, 167PS without; definitely playable, but room for improvement. The inventory screen runs at 30FPS with sound but I decided against counting that. (I did, however, count interiors since they're part of the game). Text is often glitched - this _can_ be fixed, however, by enabling texture update check (the higher, the slower the text un-glitches but better performance). Audio is not perfect.
 
-### Legend Of Zelda: Majora's Mask
+### Legend Of Zelda: Majora's Mask (NTSC)
 
 - Daedalus version: 1.1.4
 - Playable: YES
