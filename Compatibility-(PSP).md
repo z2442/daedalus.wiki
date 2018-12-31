@@ -78,6 +78,15 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: N/A
 - Notes: Crashes during HLE patching.
 
+## C
+
+### Cruisin USA (NTSC)
+- Daedalus version: 1.1.4
+- Playable: Yes
+- Sound: No (async works but terrible)
+- FPS: 4-11 (no sound), 2-8 (crappy sound)
+- Notes: DISABLED High Level Emu, DISABLED Dynarec loop opt, DISABLED dynarec memory opt, DISABLED video rate match, Disabled sound because its crappy anyway, and it boosted fps slightly.
+
 ## D
 
 ### DOOM 64 (USA) Rev. A
