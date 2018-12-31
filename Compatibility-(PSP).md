@@ -233,3 +233,11 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Sound: YES (async)
 - FPS: 13-18FPS; 16-23FPS (sound off)
 - Notes: Races run at 13-16FPS with sound, 16-18FPS without - time trials run at 15-18FPS with sound, 20-23FPS without. No apparent graphical glitches.
+
+### Wipeout 64 (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: No (async is static)
+- FPS: 8-10FPS; 8-11FPS (sound off)
+- Notes: running, almost playable. good enough to try, didnt tweak or play much. 
