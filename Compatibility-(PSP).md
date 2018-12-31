@@ -62,6 +62,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 9-30FPS
 - Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary stutters of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
 
+### Battletanx (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: NO
+- Sound: N/A
+- FPS: N/A
+- Notes: Black Screen No Load Nothing. Psp Froze
+
 ### Battletanx: Global Assault (NTSC)
 
 - Daedalus version: 1.1.4
