@@ -88,6 +88,15 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 10FPS
 - Notes: Menu is broken. Unable to get in-game - subject to further testing 
 
+## E
+
+### Excitebike 64 (NTSC)
+- Daedalus version: 1.1.4
+- Playable: Yes (altered settings)
+- Sound: No 
+- FPS: 20-27 (no sound) 1-4 (a-sync)
+- Notes: DISABLED high level emulation, DISABLED sound. DISABLED dynarec loop opt. game did not start using optimal settings, spent alot of time trying to get it to work, so im happy with these results for now.
+
 ## F
 
 ### F-Zero X (NTSC)
