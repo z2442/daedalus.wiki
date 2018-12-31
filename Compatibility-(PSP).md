@@ -141,6 +141,15 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 2-20FPS
 - Notes: Rarely breaks above 10FPS, difficult to play but not broken in any way. Dynarec Loop Optimisation causes a crash when entering the pause menu - disable.
 
+## I
+
+### International Track & Field 2000 (NTSC)
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: YES
+- FPS: 4-20 (sound
+- Notes: DISABLED high level Emu, DISABLED dynarec loop opt, bit choppy but playable, didnt play much yet
+
 ## L
 
 ### Legend of Zelda: Ocarina of Time (NTSC)
