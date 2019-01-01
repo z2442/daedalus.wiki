@@ -114,6 +114,13 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## E
 
+### Earthworm Jim 
+- Daedalus version: 1.1.4
+- Playable: Yes 
+- Sound: Yes (sync!)
+- FPS: 30-48 (sound)
+- Notes: Optimal Settings. Great Emulation on all levels I think. Didnt play much yet but its running close to perfect.
+
 ### Excitebike 64 (NTSC)
 - Daedalus version: 1.1.4
 - Playable: Yes (altered settings)
