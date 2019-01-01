@@ -114,7 +114,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## E
 
-### Earthworm Jim 
+### Earthworm Jim 3-D (NTSC)
 - Daedalus version: 1.1.4
 - Playable: Yes 
 - Sound: Yes (sync!)
