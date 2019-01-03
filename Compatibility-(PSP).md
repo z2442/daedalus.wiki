@@ -1,6 +1,6 @@
 ## Structure
 
-NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section. It also may be worth running games with the framerate limiter disabled for testing, so we can gauge how well the game runs if it has a stable full speed framerate. **If game does not boot, DISABLE high end emulation, this may help get the game loaded.**
+NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section. It also may be worth running games with the framerate limiter disabled for testing, so we can gauge how well the game runs if it has a stable full speed framerate. **If game does not boot, DISABLE high level emulation, this may help get the game loaded.**
 
 When submitting a compatibility report, please follow this structure. This may be submitted via discord or as a GitHub issue.
 
@@ -68,7 +68,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: NO
 - Sound: N/A
 - FPS: N/A
-- Notes: Black Screen No Load Nothing. Psp Froze
+- Notes: Black Screen. PSP froze.
 
 ### Battletanx: Global Assault (NTSC)
 
@@ -92,7 +92,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES (async)
 - FPS: 10-14 (sound)
-- Notes: Plays Great Using Optimal Settings, Music good during menu but static during game. audio is good. Seems to run pretty good.
+- Notes: Plays great using optimal settings. Music is good in the menu, but static during game - audio is otherwise good. Seems to run pretty good.
 
 ## D
 
@@ -102,7 +102,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES (async)
 - FPS: 25-30 FPS (with or without audio)
-- Notes: Optimal settings (without video sync? on), a bit of crackling on the sound but not annoying in anyway. Internal save doesn't work, but it has password.
+- Notes: Optimal settings (without video sync? on), a bit of crackling on the sound but not annoying in any way. Internal save doesn't work, but it has password.
 
 ### Dr Mario 64 (NTSC)
 
@@ -119,14 +119,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: Yes 
 - Sound: Yes (sync!)
 - FPS: 30-48 (sound)
-- Notes: Optimal Settings. Great Emulation on all levels I think. Didnt play much yet but its running close to perfect.
+- Notes: Optimal Settings. Great emulation on all levels I think. Didn't play much yet but it's running close to perfect.
 
 ### Excitebike 64 (NTSC)
 - Daedalus version: 1.1.4
 - Playable: Yes (altered settings)
 - Sound: No 
 - FPS: 13-27 (no sound) 1-4 (a-sync)
-- Notes: DISABLED high level emulation, DISABLED sound. DISABLED dynarec loop opt. game did not start using optimal settings, spent alot of time trying to get it to work, so im happy with these results for now.
+- Notes: DISABLED high level emulation, DISABLED dynarec loop opt. game did not start using optimal settings, spent a lot of time trying to get it to work, so I'm happy with these results for now.
 
 ## F
 
@@ -155,7 +155,7 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Playable: YES
 - Sound: YES
 - FPS: 4-20 (sound
-- Notes: DISABLED high level Emu, DISABLED dynarec loop opt, bit choppy but playable, didnt play much yet
+- Notes: DISABLED high level emulation, DISABLED dynarec loop opt, bit choppy but playable, didn't play much yet.
 
 ## L
 
@@ -171,9 +171,9 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 - Daedalus version: 1.1.4
 - Playable: YES
-- Sound: Yes (a-sync,?)
+- Sound: Yes (a-sync?)
 - FPS: 3-20FPS (sound)
-- Notes: Disabled "dyna loop" just in case. "Texture Update every 2" *fixes jumbleded letters!
+- Notes: Disabled "dynarec loop" just in case. "Texture Update every 2" fixes jumbled letters!
 Only played first levelish, defintely playable sound choppy but overall decent.
 
 ## M
@@ -184,7 +184,7 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Playable: YES
 - Sound: YES (async)
 - FPS: 18-31FPS; 25-32FPS (sound off)
-- Notes: Initial stages of a race dip low (along with a momentary stutter for the first second as the course is loaded, which I didn't count) because everyone is tightly together but then it improves. Average with sound is about 26FPS and average without is about 29FPS. Some courses exhibit crashes with all 3 dynarec speedups enabled, so experiment
+- Notes: Initial stages of a race dip low (along with a momentary stutter for the first second as the course is loaded, which I didn't count) because everyone is tightly together but then it improves. Average with sound is about 26FPS and average without is about 29FPS. Some courses exhibit crashes with all dynarec speedups enabled, so experiment.
 
 ## P
 
@@ -199,10 +199,10 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 ### Perfect Dark (NTSC)
 
 - Daedalus version: 1.1.3
-- Playable: YES (very slow)
+- Playable: NO (very slow)
 - Sound: YES (async)
 - FPS: 1-15FPS; 4-18FPS (sound off)
-- Notes: This game is "playable" in a broad sense of the word, as nothing is broken; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on at the end of the first mission.
+- Notes: This game is technically "playable", as nothing is broken; it averages around 7-10FPS and gunfights have stutters when multiple people are firing. Texture issues around Carrington Institute; I used Texture Update Check every 32 frames to fix this without much performance loss. The game actually runs at 15-30FPS in the Carrington Institute without sound, averaging 20FPS or so, but it's not a mission so I didn't count it as "in game". My PSP actually crashed with sound on before the end of the first mission.
 
 ### Pilotwings 64 (NTSC)
 
@@ -211,6 +211,17 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Sound: YES
 - FPS: 12-55 (~26 average in game)
 - Notes: With 1.1.4 the game boots and runs at full speed in the menus. Unfortunately, it crashes at the end of any level.
+
+## R
+
+### Rayman 2: The Great Escape
+
+- Daedalus version: 1.1.4 (Discord nightly)
+- Playable: YES
+- Sound: NO
+- FPS: 8-38FPS
+
+Notes: Boots up with a black menu screen but shows demo. Opening cutscene and gameplay for the first level ran at a playable framerate. Sound is bugged and is a garbled mess. Enable Video Rate Match to improve game speed. Minor video glitches can occur.
 
 ## S
 
@@ -228,7 +239,7 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Playable: NO
 - Sound: NO
 - FPS: N/A
-- Notes: Freezes at 0FPS upon boot, no matter what settings are used.
+- Notes: Freezes at 0FPS upon boot.
 
 ### Super Mario 64 (NTSC)
 
@@ -246,7 +257,7 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Playable: NO
 - Sound: YES (async)
 - FPS: 0-2FPS
-- Notes: Boots at 2FPS and simply doesn't improve. Bizarrely, menu music is actually at full speed. Game doesn't boot without audio - why? Further testing advised.
+- Notes: Boots at 2FPS and simply doesn't improve. Bizarrely, menu music is actually at full speed. Game doesn't boot without audio - why?
 
 ###  Turok 3: Shadow of Oblivion (NTSC)
 
@@ -272,4 +283,4 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Playable: YES
 - Sound: No (async is static)
 - FPS: 8-10FPS; 8-11FPS (sound off)
-- Notes: running, almost playable. good enough to try, didnt tweak or play much. 
+- Notes: Running, almost playable. Good enough to try, didn't tweak or play much. 
