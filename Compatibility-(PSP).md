@@ -289,6 +289,13 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - FPS: n/a
 - Notes: game crashes upon load, blue screen no matter settings i tried, with sound-sync& opt settings stuck at variables identified 74% closest i got so far
 
+### Top Gear Rally 2 (NTSC)
+- Daedalus version: 1.1.4
+- Playable: NO
+- Sound: no
+- FPS: n/a
+- Notes: opt settings (async) stuck at variable ident 24%, black screen other settings ive tried so far
+
 ### Turok: Dinosaur Hunter (NTSC)
 
 - Daedalus version: 1.1.3
