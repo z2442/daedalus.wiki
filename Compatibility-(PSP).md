@@ -42,6 +42,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 15-70FPS
 - Notes: This game fluctuated on a real N64 a lot similar to Goldeneye so all things considered it runs quite well without sound. No sound at all even with synchronous audio. Disable Dynarec Loop Optimisation as this causes crashes. Game averages at a good framerate and is far more playable than GoldenEye and Perfect Dark. One graphical bug: the hand with gun usually does not appear, and when it does is only half visible.
 
+### 1080 Snowboarding (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: Yes (crappy and slow)
+- FPS: 8-10(async) 10 (no sound)
+- Notes: DISABLED video rate match. doesnt emulate very well yet, game and audio is slow, best audio is static and slow. playable with no sound, garbage on screen? 
+
 ## A
 
 ### Aerogauge (NTSC)
