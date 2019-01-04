@@ -60,6 +60,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 20-32FPS; 25-70FPS (sound off)
 - Notes: Game runs flawlessly at 30FPS (with sound) without other racers. It does drop down to the low 20s at the beginning of a race where all racers are at the starting line: after that point, the game averages at 27FPS. Game runs fine with optimal settings. With sound disabled, the game only goes as low as 25FPS at the beginning and the game is full speed otherwise, with occasional drops to 28FPS.
 
+### Army Men: Sarges Heroes 2 (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: YES (async)
+- FPS: 14-20 (async)
+- Notes: DISABLED video rate match, not much dif in sound/mute, didnt play too much with settings
+
 ## B
 
 ### Banjo-Kazooie (NTSC)
