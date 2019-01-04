@@ -256,6 +256,14 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - FPS: 24-30FPS; 29-59FPS (sound off)
 - Notes: If the game crashes when entering Peach's Castle, disable Dynarec Loop Optimization. Despite being known to have issues with async sound on other builds of Daedalus, the game has no crashes with async on 1.1.3! The castle area is a strong 30FPS, although it has falters, and Bob-Omb Battlefield being a massive level also has hitches. These don't drop below 24FPS however and scenes which don't overlook most of the battlefield usually hold 30FPS well. Without sound, the game almost never drops below full speed. Performance should be almost faultless come the next update. Having Texture Update Check disabled can cause wrong textures to be displayed sometimes.
 
+### Super Mario 64 (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: YES (sync)
+- FPS: 28-31FPs (sound)
+- Notes: Blue screen crash after title screen, use optimal settings then i changed: texture update= 4 frames, sound= sync, disabled dynarec memory, disabled dyanrec loop, game runs pretty damn good. sound cut out using async when mario jumps out of tunnel in beggining. 
+
 ## T
 
 ### Turok: Dinosaur Hunter (NTSC)
