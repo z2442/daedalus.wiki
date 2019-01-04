@@ -220,8 +220,15 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Playable: YES
 - Sound: NO
 - FPS: 8-38FPS
+- Notes: Boots up with a black menu screen but shows demo. Opening cutscene and gameplay for the first level ran at a playable framerate. Sound is bugged and is a garbled mess. Enable Video Rate Match to improve game speed. Minor video glitches can occur.
 
-Notes: Boots up with a black menu screen but shows demo. Opening cutscene and gameplay for the first level ran at a playable framerate. Sound is bugged and is a garbled mess. Enable Video Rate Match to improve game speed. Minor video glitches can occur.
+### Road Rash 64 (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: No
+- Sound: No
+- FPS: 0 
+- Notes: FATAL FREEZE upon boot (0fps) no matter what settings i tried
 
 ## S
 
