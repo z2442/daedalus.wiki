@@ -1,6 +1,6 @@
 ## Structure
 
-NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section. It also may be worth running games with the framerate limiter disabled for testing, so we can gauge how well the game runs if it has a stable full speed framerate. **If game does not boot, DISABLE high level emulation, this may help get the game loaded.**
+NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section. It also may be worth running games with the framerate limiter disabled for testing, so we can gauge how well the game runs if it has a stable full speed framerate. **If game does not boot, DISABLE high level emulation, this may occasionally help get the game loaded.** If game is reported as not working, there is still a chance by changing settings, maybe you have the right settings to share with the rest of us?
 
 When submitting a compatibility report, please follow this structure. This may be submitted via discord or as a GitHub issue.
 
@@ -255,6 +255,14 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 - Sound: NO
 - FPS: N/A
 - Notes: Freezes at 0FPS upon boot.
+
+### Stunt Racer 64 (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: No
+- Sound: No
+- FPS: n/a
+- Notes: game did not load no matter which settings i tried so far
 
 ### Super Mario 64 (NTSC)
 
