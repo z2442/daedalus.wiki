@@ -65,8 +65,8 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - Daedalus version: 1.1.4
 - Playable: YES
 - Sound: YES (async)
-- FPS: 14-20 (async)
-- Notes: DISABLED video rate match, not much dif in sound/mute, didnt play too much with settings
+- FPS: 14-20 (async) 16-28 (no sound)
+- Notes: DISABLED video rate match, didnt play too much with settings
 
 ## B
 
