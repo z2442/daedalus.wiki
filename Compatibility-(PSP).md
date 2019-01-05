@@ -1,6 +1,7 @@
 ## Structure
 
 NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section. It also may be worth running games with the framerate limiter disabled for testing, so we can gauge how well the game runs if it has a stable full speed framerate. **If game does not boot, DISABLE high level emulation, this may occasionally help get the game loaded.** If game is reported as not working, there is still a chance by changing settings, maybe you have the right settings to share with the rest of us? Maybe someone used a different rom version or etc. please share your compatablity.
+ALSO, MAKE SURE you have installed and activated the plugins for psp.
 
 When submitting a compatibility report, please follow this structure. This may be submitted via discord or as a GitHub issue.
 
