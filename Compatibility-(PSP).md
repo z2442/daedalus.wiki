@@ -79,6 +79,14 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 - FPS: 9-30FPS
 - Notes: Works with optimal settings. Sometimes hits full speed or slightly above, more often without sound. Momentary stutters of 5FPS or similar were not counted because they happen on a very occasional basis, such as Bottle appearing (causing a lot of particles) and last very briefly. Some minor graphical issues.
 
+### Banjo-Tooie (NTSC)
+
+- Daedalus version: 1.1.4
+- Playable: YES
+- Sound: YES (async crappy)
+- FPS: 1-5 (sound)
+- Notes: Barely Playable... DISABLED video rate match, nothing changed it much. cut scene slow and barely working, not really playable. does load up, maybe play with sttings more.
+
 ### Battletanx (NTSC)
 
 - Daedalus version: 1.1.4
