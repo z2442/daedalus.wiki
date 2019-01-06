@@ -299,6 +299,13 @@ Only played first levelish, defintely playable sound choppy but overall decent.
 
 ## T
 
+### Top Gear Hyper-Bike (NTSC)
+- Daedalus version: 1.1.4
+- Playable: NO
+- Sound: no
+- FPS: 
+- Notes: with sound off game almost loaded, got to a colorful screen (40-58fps) and its stuck. TURNING OFF frame limit helped get it to load faster
+
 ### Top Gear Overdrive (NTSC)
 - Daedalus version: 1.1.4
 - Playable: NO
