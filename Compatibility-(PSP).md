@@ -97,6 +97,13 @@ Notes: Game runs flawlessly at 30FPS in time trial mode without other racers. It
 
 ## C
 
+### Cruis'n Exotica (NTSC)
+- Daedalus version: 1.1.4
+- Playable: Yes
+- Sound: Yes (sync)
+- FPS: 10-15 (sound)
+- Notes: garbage on screen and background occasionally, other than that runs pretty good. music is good too.
+
 ### Cruis'n USA (NTSC)
 - Daedalus version: 1.1.4
 - Playable: Yes
