@@ -1,5 +1,5 @@
 ## Compatibility List
-Please use this [Compatibility List](https://docs.google.com/spreadsheets/d/13izCg9TYUWpF3Ot3P3wVUzAk_qpsNtsNqmydakELIUQ/edit#gid=0)
+Please use this [Compatibility List](https://docs.google.com/spreadsheets/d/13izCg9TYUWpF3Ot3P3wVUzAk_qpsNtsNqmydakELIUQ/edit#gid=0)instead 
 
 NOTE: Please refer to the optimal settings page and use the settings provided there. If those settings do not work, then try and change them. If a game does work with settings changed, please report this in the "Notes" section. It also may be worth running games with the framerate limiter disabled for testing, so we can gauge how well the game runs if it has a stable full speed framerate. **If game does not boot, DISABLE high level emulation, this may occasionally help get the game loaded.** If game is reported as not working, there is still a chance by changing settings, maybe you have the right settings to share with the rest of us? Maybe someone used a different rom version or etc. please share your compatablity.
 ALSO, MAKE SURE you have installed and activated the plugins for psp and reset global settings, if using a new/updated install.
